@@ -1,0 +1,7 @@
+const students = [
+    { id: 1, name: "Alice", marks: 85 },
+    { id: 2, name: "Bob", marks: 90 },
+    { id: 3, name: "Charlie", marks: 78 }
+];
+
+console.table(students);
